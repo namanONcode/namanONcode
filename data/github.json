@@ -1,36 +1,8 @@
 {
   "username": "namanoncode",
-  "startDate": "2025-11-16",
-  "total": 1177,
+  "startDate": "2025-12-14",
+  "total": 1560,
   "counts": [
-    0,
-    7,
-    1,
-    0,
-    0,
-    1,
-    17,
-    4,
-    9,
-    2,
-    37,
-    25,
-    6,
-    2,
-    0,
-    0,
-    0,
-    12,
-    5,
-    2,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    5,
-    6,
     6,
     0,
     0,
@@ -359,57 +331,87 @@
     0,
     0,
     3,
+    6,
+    6,
+    3,
+    2,
     0,
     0,
-    1,
+    2,
     0,
+    8,
+    6,
+    0,
+    15,
+    11,
+    8,
+    76,
+    6,
+    3,
+    3,
+    24,
+    3,
     0,
     0,
     3,
-    0,
-    0
+    1,
+    3,
+    3,
+    7,
+    3,
+    1,
+    203,
+    52,
+    12,
+    26,
+    7,
+    5,
+    11,
+    5,
+    18,
+    5
   ],
-  "levels": "01100111113211000111001100111000000000001100010000111110011111100101111001010011000100011000013410001011011001021111100001000000011010011111000011000111101011100111102000011110101010000000100000001000000010111000001000111111000011000110100111010000012202211110411211101001111111100001010012111111111001111000110000000000010001001111100011110120001110010001001000100",
+  "levels": "1000000000001100010000111110011111100101111001010011000100011000011210001011011001011111100001000000011010011111000011000111101011100111101000011110101010000000100000001000000010111000001000111111000011000110100111010000011101111110211111101001111111100001010011111111111001111000110000000000010001001111100011110110001110010001111100101101112111110011111114211111111",
   "bestDay": {
-    "date": "2026-08-03",
-    "count": 70,
+    "date": "2026-12-06",
+    "count": 203,
     "level": 4,
-    "index": 260,
-    "weekIndex": 37,
-    "dayIndex": 1
+    "index": 357,
+    "weekIndex": 51,
+    "dayIndex": 0
   },
   "weeksCount": 53,
-  "daysCount": 365,
+  "daysCount": 367,
   "days": [
     {
-      "date": "2025-11-16",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2025-12-14",
+      "count": 6,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 0,
       "dayIndex": 0,
       "index": 0
     },
     {
-      "date": "2025-11-17",
-      "count": 7,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-15",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 0,
       "dayIndex": 1,
       "index": 1
     },
     {
-      "date": "2025-11-18",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-16",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 0,
       "dayIndex": 2,
       "index": 2
     },
     {
-      "date": "2025-11-19",
+      "date": "2025-12-17",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -418,7 +420,7 @@
       "index": 3
     },
     {
-      "date": "2025-11-20",
+      "date": "2025-12-18",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -427,71 +429,71 @@
       "index": 4
     },
     {
-      "date": "2025-11-21",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-19",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 0,
       "dayIndex": 5,
       "index": 5
     },
     {
-      "date": "2025-11-22",
-      "count": 17,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-20",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 0,
       "dayIndex": 6,
       "index": 6
     },
     {
-      "date": "2025-11-23",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-21",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 1,
       "dayIndex": 0,
       "index": 7
     },
     {
-      "date": "2025-11-24",
-      "count": 9,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-22",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 1,
       "dayIndex": 1,
       "index": 8
     },
     {
-      "date": "2025-11-25",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2025-12-23",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 1,
       "dayIndex": 2,
       "index": 9
     },
     {
-      "date": "2025-11-26",
-      "count": 37,
-      "level": 3,
-      "rawLevel": "THIRD_QUARTILE",
+      "date": "2025-12-24",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 1,
       "dayIndex": 3,
       "index": 10
     },
     {
-      "date": "2025-11-27",
-      "count": 25,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2025-12-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 1,
       "dayIndex": 4,
       "index": 11
     },
     {
-      "date": "2025-11-28",
-      "count": 6,
+      "date": "2025-12-26",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 1,
@@ -499,8 +501,8 @@
       "index": 12
     },
     {
-      "date": "2025-11-29",
-      "count": 2,
+      "date": "2025-12-27",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 1,
@@ -508,7 +510,7 @@
       "index": 13
     },
     {
-      "date": "2025-11-30",
+      "date": "2025-12-28",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -517,7 +519,7 @@
       "index": 14
     },
     {
-      "date": "2025-12-01",
+      "date": "2025-12-29",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -526,7 +528,7 @@
       "index": 15
     },
     {
-      "date": "2025-12-02",
+      "date": "2025-12-30",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -535,8 +537,8 @@
       "index": 16
     },
     {
-      "date": "2025-12-03",
-      "count": 12,
+      "date": "2025-12-31",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 2,
@@ -544,25 +546,25 @@
       "index": 17
     },
     {
-      "date": "2025-12-04",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-01-01",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 2,
       "dayIndex": 4,
       "index": 18
     },
     {
-      "date": "2025-12-05",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-01-02",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 2,
       "dayIndex": 5,
       "index": 19
     },
     {
-      "date": "2025-12-06",
+      "date": "2026-01-03",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -571,7 +573,7 @@
       "index": 20
     },
     {
-      "date": "2025-12-07",
+      "date": "2026-01-04",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -580,7 +582,7 @@
       "index": 21
     },
     {
-      "date": "2025-12-08",
+      "date": "2026-01-05",
       "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -589,8 +591,8 @@
       "index": 22
     },
     {
-      "date": "2025-12-09",
-      "count": 1,
+      "date": "2026-01-06",
+      "count": 9,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 3,
@@ -598,26 +600,26 @@
       "index": 23
     },
     {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-07",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 3,
       "dayIndex": 3,
       "index": 24
     },
     {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-08",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 3,
       "dayIndex": 4,
       "index": 25
     },
     {
-      "date": "2025-12-12",
-      "count": 5,
+      "date": "2026-01-09",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 3,
@@ -625,79 +627,79 @@
       "index": 26
     },
     {
-      "date": "2025-12-13",
-      "count": 6,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-01-10",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 3,
       "dayIndex": 6,
       "index": 27
     },
     {
-      "date": "2025-12-14",
-      "count": 6,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-01-11",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 4,
       "dayIndex": 0,
       "index": 28
     },
     {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-12",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 1,
       "index": 29
     },
     {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-13",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 2,
       "index": 30
     },
     {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-14",
+      "count": 6,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 3,
       "index": 31
     },
     {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-15",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 4,
       "index": 32
     },
     {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-16",
+      "count": 8,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 5,
       "index": 33
     },
     {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-17",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 4,
       "dayIndex": 6,
       "index": 34
     },
     {
-      "date": "2025-12-21",
+      "date": "2026-01-18",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -706,7 +708,7 @@
       "index": 35
     },
     {
-      "date": "2025-12-22",
+      "date": "2026-01-19",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -715,16 +717,16 @@
       "index": 36
     },
     {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-20",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 5,
       "dayIndex": 2,
       "index": 37
     },
     {
-      "date": "2025-12-24",
+      "date": "2026-01-21",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -733,17 +735,17 @@
       "index": 38
     },
     {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-22",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 5,
       "dayIndex": 4,
       "index": 39
     },
     {
-      "date": "2025-12-26",
-      "count": 3,
+      "date": "2026-01-23",
+      "count": 12,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 5,
@@ -751,8 +753,8 @@
       "index": 40
     },
     {
-      "date": "2025-12-27",
-      "count": 1,
+      "date": "2026-01-24",
+      "count": 4,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 5,
@@ -760,16 +762,16 @@
       "index": 41
     },
     {
-      "date": "2025-12-28",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-25",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 6,
       "dayIndex": 0,
       "index": 42
     },
     {
-      "date": "2025-12-29",
+      "date": "2026-01-26",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -778,7 +780,7 @@
       "index": 43
     },
     {
-      "date": "2025-12-30",
+      "date": "2026-01-27",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -787,8 +789,8 @@
       "index": 44
     },
     {
-      "date": "2025-12-31",
-      "count": 2,
+      "date": "2026-01-28",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 6,
@@ -796,7 +798,7 @@
       "index": 45
     },
     {
-      "date": "2026-01-01",
+      "date": "2026-01-29",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -805,16 +807,16 @@
       "index": 46
     },
     {
-      "date": "2026-01-02",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-01-30",
+      "count": 4,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 6,
       "dayIndex": 5,
       "index": 47
     },
     {
-      "date": "2026-01-03",
+      "date": "2026-01-31",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -823,7 +825,7 @@
       "index": 48
     },
     {
-      "date": "2026-01-04",
+      "date": "2026-02-01",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -832,7 +834,7 @@
       "index": 49
     },
     {
-      "date": "2026-01-05",
+      "date": "2026-02-02",
       "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -841,8 +843,8 @@
       "index": 50
     },
     {
-      "date": "2026-01-06",
-      "count": 9,
+      "date": "2026-02-03",
+      "count": 16,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 7,
@@ -850,43 +852,43 @@
       "index": 51
     },
     {
-      "date": "2026-01-07",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-04",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 7,
       "dayIndex": 3,
       "index": 52
     },
     {
-      "date": "2026-01-08",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-05",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 7,
       "dayIndex": 4,
       "index": 53
     },
     {
-      "date": "2026-01-09",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-06",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 7,
       "dayIndex": 5,
       "index": 54
     },
     {
-      "date": "2026-01-10",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-02-07",
+      "count": 7,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 7,
       "dayIndex": 6,
       "index": 55
     },
     {
-      "date": "2026-01-11",
+      "date": "2026-02-08",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -895,25 +897,25 @@
       "index": 56
     },
     {
-      "date": "2026-01-12",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-09",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 8,
       "dayIndex": 1,
       "index": 57
     },
     {
-      "date": "2026-01-13",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-10",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 8,
       "dayIndex": 2,
       "index": 58
     },
     {
-      "date": "2026-01-14",
+      "date": "2026-02-11",
       "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -922,8 +924,8 @@
       "index": 59
     },
     {
-      "date": "2026-01-15",
-      "count": 2,
+      "date": "2026-02-12",
+      "count": 7,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 8,
@@ -931,25 +933,25 @@
       "index": 60
     },
     {
-      "date": "2026-01-16",
-      "count": 8,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-13",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 8,
       "dayIndex": 5,
       "index": 61
     },
     {
-      "date": "2026-01-17",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-14",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 8,
       "dayIndex": 6,
       "index": 62
     },
     {
-      "date": "2026-01-18",
+      "date": "2026-02-15",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -958,7 +960,7 @@
       "index": 63
     },
     {
-      "date": "2026-01-19",
+      "date": "2026-02-16",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -967,7 +969,7 @@
       "index": 64
     },
     {
-      "date": "2026-01-20",
+      "date": "2026-02-17",
       "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -976,26 +978,26 @@
       "index": 65
     },
     {
-      "date": "2026-01-21",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-02-18",
+      "count": 37,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 9,
       "dayIndex": 3,
       "index": 66
     },
     {
-      "date": "2026-01-22",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-19",
+      "count": 58,
+      "level": 2,
+      "rawLevel": "SECOND_QUARTILE",
       "weekIndex": 9,
       "dayIndex": 4,
       "index": 67
     },
     {
-      "date": "2026-01-23",
-      "count": 12,
+      "date": "2026-02-20",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 9,
@@ -1003,25 +1005,25 @@
       "index": 68
     },
     {
-      "date": "2026-01-24",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-21",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 9,
       "dayIndex": 6,
       "index": 69
     },
     {
-      "date": "2026-01-25",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-22",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 10,
       "dayIndex": 0,
       "index": 70
     },
     {
-      "date": "2026-01-26",
+      "date": "2026-02-23",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1030,35 +1032,35 @@
       "index": 71
     },
     {
-      "date": "2026-01-27",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-02-24",
+      "count": 10,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 10,
       "dayIndex": 2,
       "index": 72
     },
     {
-      "date": "2026-01-28",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-02-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 10,
       "dayIndex": 3,
       "index": 73
     },
     {
-      "date": "2026-01-29",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-02-26",
+      "count": 6,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 10,
       "dayIndex": 4,
       "index": 74
     },
     {
-      "date": "2026-01-30",
-      "count": 4,
+      "date": "2026-02-27",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 10,
@@ -1066,7 +1068,7 @@
       "index": 75
     },
     {
-      "date": "2026-01-31",
+      "date": "2026-02-28",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1075,17 +1077,17 @@
       "index": 76
     },
     {
-      "date": "2026-02-01",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-01",
+      "count": 9,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 11,
       "dayIndex": 0,
       "index": 77
     },
     {
-      "date": "2026-02-02",
-      "count": 1,
+      "date": "2026-03-02",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 11,
@@ -1093,16 +1095,16 @@
       "index": 78
     },
     {
-      "date": "2026-02-03",
-      "count": 16,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-03",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 11,
       "dayIndex": 2,
       "index": 79
     },
     {
-      "date": "2026-02-04",
+      "date": "2026-03-04",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1111,16 +1113,16 @@
       "index": 80
     },
     {
-      "date": "2026-02-05",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-05",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 11,
       "dayIndex": 4,
       "index": 81
     },
     {
-      "date": "2026-02-06",
+      "date": "2026-03-06",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1129,8 +1131,8 @@
       "index": 82
     },
     {
-      "date": "2026-02-07",
-      "count": 7,
+      "date": "2026-03-07",
+      "count": 18,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 11,
@@ -1138,35 +1140,35 @@
       "index": 83
     },
     {
-      "date": "2026-02-08",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-08",
+      "count": 10,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 12,
       "dayIndex": 0,
       "index": 84
     },
     {
-      "date": "2026-02-09",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-09",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 12,
       "dayIndex": 1,
       "index": 85
     },
     {
-      "date": "2026-02-10",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-10",
+      "count": 11,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 12,
       "dayIndex": 2,
       "index": 86
     },
     {
-      "date": "2026-02-11",
-      "count": 6,
+      "date": "2026-03-11",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 12,
@@ -1174,8 +1176,8 @@
       "index": 87
     },
     {
-      "date": "2026-02-12",
-      "count": 7,
+      "date": "2026-03-12",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 12,
@@ -1183,7 +1185,7 @@
       "index": 88
     },
     {
-      "date": "2026-02-13",
+      "date": "2026-03-13",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1192,7 +1194,7 @@
       "index": 89
     },
     {
-      "date": "2026-02-14",
+      "date": "2026-03-14",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1201,7 +1203,7 @@
       "index": 90
     },
     {
-      "date": "2026-02-15",
+      "date": "2026-03-15",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1210,7 +1212,7 @@
       "index": 91
     },
     {
-      "date": "2026-02-16",
+      "date": "2026-03-16",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1219,8 +1221,8 @@
       "index": 92
     },
     {
-      "date": "2026-02-17",
-      "count": 1,
+      "date": "2026-03-17",
+      "count": 4,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 13,
@@ -1228,34 +1230,34 @@
       "index": 93
     },
     {
-      "date": "2026-02-18",
-      "count": 37,
-      "level": 3,
-      "rawLevel": "THIRD_QUARTILE",
+      "date": "2026-03-18",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 13,
       "dayIndex": 3,
       "index": 94
     },
     {
-      "date": "2026-02-19",
-      "count": 58,
-      "level": 4,
-      "rawLevel": "FOURTH_QUARTILE",
+      "date": "2026-03-19",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 13,
       "dayIndex": 4,
       "index": 95
     },
     {
-      "date": "2026-02-20",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-20",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 13,
       "dayIndex": 5,
       "index": 96
     },
     {
-      "date": "2026-02-21",
+      "date": "2026-03-21",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1264,7 +1266,7 @@
       "index": 97
     },
     {
-      "date": "2026-02-22",
+      "date": "2026-03-22",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1273,7 +1275,7 @@
       "index": 98
     },
     {
-      "date": "2026-02-23",
+      "date": "2026-03-23",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1282,26 +1284,26 @@
       "index": 99
     },
     {
-      "date": "2026-02-24",
-      "count": 10,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-24",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 14,
       "dayIndex": 2,
       "index": 100
     },
     {
-      "date": "2026-02-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-25",
+      "count": 4,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 14,
       "dayIndex": 3,
       "index": 101
     },
     {
-      "date": "2026-02-26",
-      "count": 6,
+      "date": "2026-03-26",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 14,
@@ -1309,62 +1311,62 @@
       "index": 102
     },
     {
-      "date": "2026-02-27",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-27",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 14,
       "dayIndex": 5,
       "index": 103
     },
     {
-      "date": "2026-02-28",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-28",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 14,
       "dayIndex": 6,
       "index": 104
     },
     {
-      "date": "2026-03-01",
-      "count": 9,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-29",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 15,
       "dayIndex": 0,
       "index": 105
     },
     {
-      "date": "2026-03-02",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-03-30",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 15,
       "dayIndex": 1,
       "index": 106
     },
     {
-      "date": "2026-03-03",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-03-31",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 15,
       "dayIndex": 2,
       "index": 107
     },
     {
-      "date": "2026-03-04",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-01",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 15,
       "dayIndex": 3,
       "index": 108
     },
     {
-      "date": "2026-03-05",
-      "count": 2,
+      "date": "2026-04-02",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 15,
@@ -1372,62 +1374,62 @@
       "index": 109
     },
     {
-      "date": "2026-03-06",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-03",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 15,
       "dayIndex": 5,
       "index": 110
     },
     {
-      "date": "2026-03-07",
-      "count": 18,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-04-04",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 15,
       "dayIndex": 6,
       "index": 111
     },
     {
-      "date": "2026-03-08",
-      "count": 10,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-05",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 16,
       "dayIndex": 0,
       "index": 112
     },
     {
-      "date": "2026-03-09",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-06",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 16,
       "dayIndex": 1,
       "index": 113
     },
     {
-      "date": "2026-03-10",
-      "count": 11,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-07",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 16,
       "dayIndex": 2,
       "index": 114
     },
     {
-      "date": "2026-03-11",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-08",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 16,
       "dayIndex": 3,
       "index": 115
     },
     {
-      "date": "2026-03-12",
-      "count": 3,
+      "date": "2026-04-09",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 16,
@@ -1435,16 +1437,16 @@
       "index": 116
     },
     {
-      "date": "2026-03-13",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-10",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 16,
       "dayIndex": 5,
       "index": 117
     },
     {
-      "date": "2026-03-14",
+      "date": "2026-04-11",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1453,7 +1455,7 @@
       "index": 118
     },
     {
-      "date": "2026-03-15",
+      "date": "2026-04-12",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1462,7 +1464,7 @@
       "index": 119
     },
     {
-      "date": "2026-03-16",
+      "date": "2026-04-13",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1471,8 +1473,8 @@
       "index": 120
     },
     {
-      "date": "2026-03-17",
-      "count": 4,
+      "date": "2026-04-14",
+      "count": 8,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 17,
@@ -1480,34 +1482,34 @@
       "index": 121
     },
     {
-      "date": "2026-03-18",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-15",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 17,
       "dayIndex": 3,
       "index": 122
     },
     {
-      "date": "2026-03-19",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-16",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 17,
       "dayIndex": 4,
       "index": 123
     },
     {
-      "date": "2026-03-20",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-17",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 17,
       "dayIndex": 5,
       "index": 124
     },
     {
-      "date": "2026-03-21",
+      "date": "2026-04-18",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1516,16 +1518,16 @@
       "index": 125
     },
     {
-      "date": "2026-03-22",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-19",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 18,
       "dayIndex": 0,
       "index": 126
     },
     {
-      "date": "2026-03-23",
+      "date": "2026-04-20",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1534,17 +1536,17 @@
       "index": 127
     },
     {
-      "date": "2026-03-24",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-21",
+      "count": 4,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 18,
       "dayIndex": 2,
       "index": 128
     },
     {
-      "date": "2026-03-25",
-      "count": 4,
+      "date": "2026-04-22",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 18,
@@ -1552,8 +1554,8 @@
       "index": 129
     },
     {
-      "date": "2026-03-26",
-      "count": 3,
+      "date": "2026-04-23",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 18,
@@ -1561,7 +1563,7 @@
       "index": 130
     },
     {
-      "date": "2026-03-27",
+      "date": "2026-04-24",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1570,35 +1572,35 @@
       "index": 131
     },
     {
-      "date": "2026-03-28",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 18,
       "dayIndex": 6,
       "index": 132
     },
     {
-      "date": "2026-03-29",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-26",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 19,
       "dayIndex": 0,
       "index": 133
     },
     {
-      "date": "2026-03-30",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-04-27",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 19,
       "dayIndex": 1,
       "index": 134
     },
     {
-      "date": "2026-03-31",
-      "count": 2,
+      "date": "2026-04-28",
+      "count": 12,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 19,
@@ -1606,8 +1608,8 @@
       "index": 135
     },
     {
-      "date": "2026-04-01",
-      "count": 1,
+      "date": "2026-04-29",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 19,
@@ -1615,17 +1617,17 @@
       "index": 136
     },
     {
-      "date": "2026-04-02",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-04-30",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 19,
       "dayIndex": 4,
       "index": 137
     },
     {
-      "date": "2026-04-03",
-      "count": 1,
+      "date": "2026-05-01",
+      "count": 26,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 19,
@@ -1633,16 +1635,16 @@
       "index": 138
     },
     {
-      "date": "2026-04-04",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-02",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 19,
       "dayIndex": 6,
       "index": 139
     },
     {
-      "date": "2026-04-05",
+      "date": "2026-05-03",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1651,7 +1653,7 @@
       "index": 140
     },
     {
-      "date": "2026-04-06",
+      "date": "2026-05-04",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1660,7 +1662,7 @@
       "index": 141
     },
     {
-      "date": "2026-04-07",
+      "date": "2026-05-05",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1669,17 +1671,17 @@
       "index": 142
     },
     {
-      "date": "2026-04-08",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-05-06",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 20,
       "dayIndex": 3,
       "index": 143
     },
     {
-      "date": "2026-04-09",
-      "count": 2,
+      "date": "2026-05-07",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 20,
@@ -1687,8 +1689,8 @@
       "index": 144
     },
     {
-      "date": "2026-04-10",
-      "count": 1,
+      "date": "2026-05-08",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 20,
@@ -1696,16 +1698,16 @@
       "index": 145
     },
     {
-      "date": "2026-04-11",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-05-09",
+      "count": 10,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 20,
       "dayIndex": 6,
       "index": 146
     },
     {
-      "date": "2026-04-12",
+      "date": "2026-05-10",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1714,26 +1716,26 @@
       "index": 147
     },
     {
-      "date": "2026-04-13",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-05-11",
+      "count": 10,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 21,
       "dayIndex": 1,
       "index": 148
     },
     {
-      "date": "2026-04-14",
-      "count": 8,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-12",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 21,
       "dayIndex": 2,
       "index": 149
     },
     {
-      "date": "2026-04-15",
-      "count": 5,
+      "date": "2026-05-13",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 21,
@@ -1741,17 +1743,17 @@
       "index": 150
     },
     {
-      "date": "2026-04-16",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-14",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 21,
       "dayIndex": 4,
       "index": 151
     },
     {
-      "date": "2026-04-17",
-      "count": 3,
+      "date": "2026-05-15",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 21,
@@ -1759,7 +1761,7 @@
       "index": 152
     },
     {
-      "date": "2026-04-18",
+      "date": "2026-05-16",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1768,16 +1770,16 @@
       "index": 153
     },
     {
-      "date": "2026-04-19",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-17",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 22,
       "dayIndex": 0,
       "index": 154
     },
     {
-      "date": "2026-04-20",
+      "date": "2026-05-18",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1786,34 +1788,34 @@
       "index": 155
     },
     {
-      "date": "2026-04-21",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-19",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 22,
       "dayIndex": 2,
       "index": 156
     },
     {
-      "date": "2026-04-22",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-20",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 22,
       "dayIndex": 3,
       "index": 157
     },
     {
-      "date": "2026-04-23",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-21",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 22,
       "dayIndex": 4,
       "index": 158
     },
     {
-      "date": "2026-04-24",
+      "date": "2026-05-22",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1822,52 +1824,52 @@
       "index": 159
     },
     {
-      "date": "2026-04-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-05-23",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 22,
       "dayIndex": 6,
       "index": 160
     },
     {
-      "date": "2026-04-26",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-24",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 23,
       "dayIndex": 0,
       "index": 161
     },
     {
-      "date": "2026-04-27",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 23,
       "dayIndex": 1,
       "index": 162
     },
     {
-      "date": "2026-04-28",
-      "count": 12,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-26",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 23,
       "dayIndex": 2,
       "index": 163
     },
     {
-      "date": "2026-04-29",
-      "count": 6,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-05-27",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 23,
       "dayIndex": 3,
       "index": 164
     },
     {
-      "date": "2026-04-30",
+      "date": "2026-05-28",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1876,16 +1878,16 @@
       "index": 165
     },
     {
-      "date": "2026-05-01",
-      "count": 26,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-05-29",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 23,
       "dayIndex": 5,
       "index": 166
     },
     {
-      "date": "2026-05-02",
+      "date": "2026-05-30",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1894,16 +1896,16 @@
       "index": 167
     },
     {
-      "date": "2026-05-03",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-05-31",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 24,
       "dayIndex": 0,
       "index": 168
     },
     {
-      "date": "2026-05-04",
+      "date": "2026-06-01",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1912,7 +1914,7 @@
       "index": 169
     },
     {
-      "date": "2026-05-05",
+      "date": "2026-06-02",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1921,43 +1923,43 @@
       "index": 170
     },
     {
-      "date": "2026-05-06",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-03",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 24,
       "dayIndex": 3,
       "index": 171
     },
     {
-      "date": "2026-05-07",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-04",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 24,
       "dayIndex": 4,
       "index": 172
     },
     {
-      "date": "2026-05-08",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-05",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 24,
       "dayIndex": 5,
       "index": 173
     },
     {
-      "date": "2026-05-09",
-      "count": 10,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-06",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 24,
       "dayIndex": 6,
       "index": 174
     },
     {
-      "date": "2026-05-10",
+      "date": "2026-06-07",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1966,8 +1968,8 @@
       "index": 175
     },
     {
-      "date": "2026-05-11",
-      "count": 10,
+      "date": "2026-06-08",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 25,
@@ -1975,7 +1977,7 @@
       "index": 176
     },
     {
-      "date": "2026-05-12",
+      "date": "2026-06-09",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -1984,8 +1986,8 @@
       "index": 177
     },
     {
-      "date": "2026-05-13",
-      "count": 1,
+      "date": "2026-06-10",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 25,
@@ -1993,17 +1995,17 @@
       "index": 178
     },
     {
-      "date": "2026-05-14",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-11",
+      "count": 4,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 25,
       "dayIndex": 4,
       "index": 179
     },
     {
-      "date": "2026-05-15",
-      "count": 1,
+      "date": "2026-06-12",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 25,
@@ -2011,7 +2013,7 @@
       "index": 180
     },
     {
-      "date": "2026-05-16",
+      "date": "2026-06-13",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2020,7 +2022,7 @@
       "index": 181
     },
     {
-      "date": "2026-05-17",
+      "date": "2026-06-14",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2029,7 +2031,7 @@
       "index": 182
     },
     {
-      "date": "2026-05-18",
+      "date": "2026-06-15",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2038,7 +2040,7 @@
       "index": 183
     },
     {
-      "date": "2026-05-19",
+      "date": "2026-06-16",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2047,7 +2049,7 @@
       "index": 184
     },
     {
-      "date": "2026-05-20",
+      "date": "2026-06-17",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2056,16 +2058,16 @@
       "index": 185
     },
     {
-      "date": "2026-05-21",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-18",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 26,
       "dayIndex": 4,
       "index": 186
     },
     {
-      "date": "2026-05-22",
+      "date": "2026-06-19",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2074,16 +2076,16 @@
       "index": 187
     },
     {
-      "date": "2026-05-23",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-20",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 26,
       "dayIndex": 6,
       "index": 188
     },
     {
-      "date": "2026-05-24",
+      "date": "2026-06-21",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2092,70 +2094,70 @@
       "index": 189
     },
     {
-      "date": "2026-05-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-22",
+      "count": 4,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 1,
       "index": 190
     },
     {
-      "date": "2026-05-26",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-23",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 2,
       "index": 191
     },
     {
-      "date": "2026-05-27",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-24",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 3,
       "index": 192
     },
     {
-      "date": "2026-05-28",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-25",
+      "count": 7,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 4,
       "index": 193
     },
     {
-      "date": "2026-05-29",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-26",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 5,
       "index": 194
     },
     {
-      "date": "2026-05-30",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-06-27",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 27,
       "dayIndex": 6,
       "index": 195
     },
     {
-      "date": "2026-05-31",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-06-28",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 28,
       "dayIndex": 0,
       "index": 196
     },
     {
-      "date": "2026-06-01",
+      "date": "2026-06-29",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2164,7 +2166,7 @@
       "index": 197
     },
     {
-      "date": "2026-06-02",
+      "date": "2026-06-30",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2173,7 +2175,7 @@
       "index": 198
     },
     {
-      "date": "2026-06-03",
+      "date": "2026-07-01",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2182,25 +2184,25 @@
       "index": 199
     },
     {
-      "date": "2026-06-04",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-02",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 28,
       "dayIndex": 4,
       "index": 200
     },
     {
-      "date": "2026-06-05",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-03",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 28,
       "dayIndex": 5,
       "index": 201
     },
     {
-      "date": "2026-06-06",
+      "date": "2026-07-04",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2209,7 +2211,7 @@
       "index": 202
     },
     {
-      "date": "2026-06-07",
+      "date": "2026-07-05",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2218,26 +2220,26 @@
       "index": 203
     },
     {
-      "date": "2026-06-08",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-06",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 29,
       "dayIndex": 1,
       "index": 204
     },
     {
-      "date": "2026-06-09",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-07",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 29,
       "dayIndex": 2,
       "index": 205
     },
     {
-      "date": "2026-06-10",
-      "count": 3,
+      "date": "2026-07-08",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 29,
@@ -2245,17 +2247,17 @@
       "index": 206
     },
     {
-      "date": "2026-06-11",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-09",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 29,
       "dayIndex": 4,
       "index": 207
     },
     {
-      "date": "2026-06-12",
-      "count": 6,
+      "date": "2026-07-10",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 29,
@@ -2263,7 +2265,7 @@
       "index": 208
     },
     {
-      "date": "2026-06-13",
+      "date": "2026-07-11",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2272,7 +2274,7 @@
       "index": 209
     },
     {
-      "date": "2026-06-14",
+      "date": "2026-07-12",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2281,52 +2283,52 @@
       "index": 210
     },
     {
-      "date": "2026-06-15",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-13",
+      "count": 14,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 30,
       "dayIndex": 1,
       "index": 211
     },
     {
-      "date": "2026-06-16",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-14",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 30,
       "dayIndex": 2,
       "index": 212
     },
     {
-      "date": "2026-06-17",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-15",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 30,
       "dayIndex": 3,
       "index": 213
     },
     {
-      "date": "2026-06-18",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-16",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 30,
       "dayIndex": 4,
       "index": 214
     },
     {
-      "date": "2026-06-19",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-17",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 30,
       "dayIndex": 5,
       "index": 215
     },
     {
-      "date": "2026-06-20",
+      "date": "2026-07-18",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2335,7 +2337,7 @@
       "index": 216
     },
     {
-      "date": "2026-06-21",
+      "date": "2026-07-19",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2344,35 +2346,35 @@
       "index": 217
     },
     {
-      "date": "2026-06-22",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-20",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 31,
       "dayIndex": 1,
       "index": 218
     },
     {
-      "date": "2026-06-23",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-21",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 31,
       "dayIndex": 2,
       "index": 219
     },
     {
-      "date": "2026-06-24",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-07-22",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 31,
       "dayIndex": 3,
       "index": 220
     },
     {
-      "date": "2026-06-25",
-      "count": 7,
+      "date": "2026-07-23",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 31,
@@ -2380,8 +2382,8 @@
       "index": 221
     },
     {
-      "date": "2026-06-26",
-      "count": 1,
+      "date": "2026-07-24",
+      "count": 34,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 31,
@@ -2389,8 +2391,8 @@
       "index": 222
     },
     {
-      "date": "2026-06-27",
-      "count": 1,
+      "date": "2026-07-25",
+      "count": 24,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 31,
@@ -2398,7 +2400,7 @@
       "index": 223
     },
     {
-      "date": "2026-06-28",
+      "date": "2026-07-26",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2407,35 +2409,35 @@
       "index": 224
     },
     {
-      "date": "2026-06-29",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-27",
+      "count": 18,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
       "dayIndex": 1,
       "index": 225
     },
     {
-      "date": "2026-06-30",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-28",
+      "count": 24,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
       "dayIndex": 2,
       "index": 226
     },
     {
-      "date": "2026-07-01",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-07-29",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
       "dayIndex": 3,
       "index": 227
     },
     {
-      "date": "2026-07-02",
-      "count": 1,
+      "date": "2026-07-30",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
@@ -2443,8 +2445,8 @@
       "index": 228
     },
     {
-      "date": "2026-07-03",
-      "count": 3,
+      "date": "2026-07-31",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
@@ -2452,16 +2454,16 @@
       "index": 229
     },
     {
-      "date": "2026-07-04",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-01",
+      "count": 12,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 32,
       "dayIndex": 6,
       "index": 230
     },
     {
-      "date": "2026-07-05",
+      "date": "2026-08-02",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2470,17 +2472,17 @@
       "index": 231
     },
     {
-      "date": "2026-07-06",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-03",
+      "count": 70,
+      "level": 2,
+      "rawLevel": "SECOND_QUARTILE",
       "weekIndex": 33,
       "dayIndex": 1,
       "index": 232
     },
     {
-      "date": "2026-07-07",
-      "count": 2,
+      "date": "2026-08-04",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 33,
@@ -2488,8 +2490,8 @@
       "index": 233
     },
     {
-      "date": "2026-07-08",
-      "count": 1,
+      "date": "2026-08-05",
+      "count": 7,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 33,
@@ -2497,17 +2499,17 @@
       "index": 234
     },
     {
-      "date": "2026-07-09",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-06",
+      "count": 27,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 33,
       "dayIndex": 4,
       "index": 235
     },
     {
-      "date": "2026-07-10",
-      "count": 1,
+      "date": "2026-08-07",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 33,
@@ -2515,35 +2517,35 @@
       "index": 236
     },
     {
-      "date": "2026-07-11",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-08",
+      "count": 9,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 33,
       "dayIndex": 6,
       "index": 237
     },
     {
-      "date": "2026-07-12",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-09",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 34,
       "dayIndex": 0,
       "index": 238
     },
     {
-      "date": "2026-07-13",
-      "count": 14,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-08-10",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 34,
       "dayIndex": 1,
       "index": 239
     },
     {
-      "date": "2026-07-14",
-      "count": 1,
+      "date": "2026-08-11",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 34,
@@ -2551,16 +2553,16 @@
       "index": 240
     },
     {
-      "date": "2026-07-15",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-08-12",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 34,
       "dayIndex": 3,
       "index": 241
     },
     {
-      "date": "2026-07-16",
+      "date": "2026-08-13",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2569,8 +2571,8 @@
       "index": 242
     },
     {
-      "date": "2026-07-17",
-      "count": 2,
+      "date": "2026-08-14",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 34,
@@ -2578,53 +2580,53 @@
       "index": 243
     },
     {
-      "date": "2026-07-18",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-15",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 34,
       "dayIndex": 6,
       "index": 244
     },
     {
-      "date": "2026-07-19",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-16",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
       "dayIndex": 0,
       "index": 245
     },
     {
-      "date": "2026-07-20",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-17",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
       "dayIndex": 1,
       "index": 246
     },
     {
-      "date": "2026-07-21",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-18",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
       "dayIndex": 2,
       "index": 247
     },
     {
-      "date": "2026-07-22",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-08-19",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
       "dayIndex": 3,
       "index": 248
     },
     {
-      "date": "2026-07-23",
-      "count": 1,
+      "date": "2026-08-20",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
@@ -2632,25 +2634,25 @@
       "index": 249
     },
     {
-      "date": "2026-07-24",
-      "count": 34,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-08-21",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 35,
       "dayIndex": 5,
       "index": 250
     },
     {
-      "date": "2026-07-25",
-      "count": 24,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-08-22",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 35,
       "dayIndex": 6,
       "index": 251
     },
     {
-      "date": "2026-07-26",
+      "date": "2026-08-23",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2659,26 +2661,26 @@
       "index": 252
     },
     {
-      "date": "2026-07-27",
-      "count": 18,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-08-24",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 36,
       "dayIndex": 1,
       "index": 253
     },
     {
-      "date": "2026-07-28",
-      "count": 24,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-08-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 36,
       "dayIndex": 2,
       "index": 254
     },
     {
-      "date": "2026-07-29",
-      "count": 2,
+      "date": "2026-08-26",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 36,
@@ -2686,16 +2688,16 @@
       "index": 255
     },
     {
-      "date": "2026-07-30",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-08-27",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 36,
       "dayIndex": 4,
       "index": 256
     },
     {
-      "date": "2026-07-31",
+      "date": "2026-08-28",
       "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -2704,16 +2706,16 @@
       "index": 257
     },
     {
-      "date": "2026-08-01",
-      "count": 12,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-08-29",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 36,
       "dayIndex": 6,
       "index": 258
     },
     {
-      "date": "2026-08-02",
+      "date": "2026-08-30",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2722,17 +2724,17 @@
       "index": 259
     },
     {
-      "date": "2026-08-03",
-      "count": 70,
-      "level": 4,
-      "rawLevel": "FOURTH_QUARTILE",
+      "date": "2026-08-31",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
       "dayIndex": 1,
       "index": 260
     },
     {
-      "date": "2026-08-04",
-      "count": 5,
+      "date": "2026-09-01",
+      "count": 19,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
@@ -2740,8 +2742,8 @@
       "index": 261
     },
     {
-      "date": "2026-08-05",
-      "count": 7,
+      "date": "2026-09-02",
+      "count": 15,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
@@ -2749,17 +2751,17 @@
       "index": 262
     },
     {
-      "date": "2026-08-06",
-      "count": 27,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-09-03",
+      "count": 12,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
       "dayIndex": 4,
       "index": 263
     },
     {
-      "date": "2026-08-07",
-      "count": 6,
+      "date": "2026-09-04",
+      "count": 15,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
@@ -2767,8 +2769,8 @@
       "index": 264
     },
     {
-      "date": "2026-08-08",
-      "count": 9,
+      "date": "2026-09-05",
+      "count": 10,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 37,
@@ -2776,8 +2778,8 @@
       "index": 265
     },
     {
-      "date": "2026-08-09",
-      "count": 3,
+      "date": "2026-09-06",
+      "count": 13,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 38,
@@ -2785,16 +2787,16 @@
       "index": 266
     },
     {
-      "date": "2026-08-10",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-09-07",
+      "count": 7,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 38,
       "dayIndex": 1,
       "index": 267
     },
     {
-      "date": "2026-08-11",
+      "date": "2026-09-08",
       "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -2803,44 +2805,44 @@
       "index": 268
     },
     {
-      "date": "2026-08-12",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-09-09",
+      "count": 12,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 38,
       "dayIndex": 3,
       "index": 269
     },
     {
-      "date": "2026-08-13",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-09-10",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 38,
       "dayIndex": 4,
       "index": 270
     },
     {
-      "date": "2026-08-14",
-      "count": 6,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-11",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 38,
       "dayIndex": 5,
       "index": 271
     },
     {
-      "date": "2026-08-15",
-      "count": 5,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-12",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 38,
       "dayIndex": 6,
       "index": 272
     },
     {
-      "date": "2026-08-16",
-      "count": 5,
+      "date": "2026-09-13",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 39,
@@ -2848,8 +2850,8 @@
       "index": 273
     },
     {
-      "date": "2026-08-17",
-      "count": 3,
+      "date": "2026-09-14",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 39,
@@ -2857,8 +2859,8 @@
       "index": 274
     },
     {
-      "date": "2026-08-18",
-      "count": 1,
+      "date": "2026-09-15",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 39,
@@ -2866,8 +2868,8 @@
       "index": 275
     },
     {
-      "date": "2026-08-19",
-      "count": 2,
+      "date": "2026-09-16",
+      "count": 4,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 39,
@@ -2875,25 +2877,25 @@
       "index": 276
     },
     {
-      "date": "2026-08-20",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-17",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 39,
       "dayIndex": 4,
       "index": 277
     },
     {
-      "date": "2026-08-21",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-18",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 39,
       "dayIndex": 5,
       "index": 278
     },
     {
-      "date": "2026-08-22",
+      "date": "2026-09-19",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2902,25 +2904,25 @@
       "index": 279
     },
     {
-      "date": "2026-08-23",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-09-20",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 40,
       "dayIndex": 0,
       "index": 280
     },
     {
-      "date": "2026-08-24",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-09-21",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 40,
       "dayIndex": 1,
       "index": 281
     },
     {
-      "date": "2026-08-25",
+      "date": "2026-09-22",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2929,16 +2931,16 @@
       "index": 282
     },
     {
-      "date": "2026-08-26",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-23",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 40,
       "dayIndex": 3,
       "index": 283
     },
     {
-      "date": "2026-08-27",
+      "date": "2026-09-24",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2947,16 +2949,16 @@
       "index": 284
     },
     {
-      "date": "2026-08-28",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-25",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 40,
       "dayIndex": 5,
       "index": 285
     },
     {
-      "date": "2026-08-29",
+      "date": "2026-09-26",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2965,7 +2967,7 @@
       "index": 286
     },
     {
-      "date": "2026-08-30",
+      "date": "2026-09-27",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -2974,53 +2976,53 @@
       "index": 287
     },
     {
-      "date": "2026-08-31",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-28",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 41,
       "dayIndex": 1,
       "index": 288
     },
     {
-      "date": "2026-09-01",
-      "count": 19,
-      "level": 2,
-      "rawLevel": "SECOND_QUARTILE",
+      "date": "2026-09-29",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 41,
       "dayIndex": 2,
       "index": 289
     },
     {
-      "date": "2026-09-02",
-      "count": 15,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-09-30",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 41,
       "dayIndex": 3,
       "index": 290
     },
     {
-      "date": "2026-09-03",
-      "count": 12,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-01",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 41,
       "dayIndex": 4,
       "index": 291
     },
     {
-      "date": "2026-09-04",
-      "count": 15,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-02",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 41,
       "dayIndex": 5,
       "index": 292
     },
     {
-      "date": "2026-09-05",
-      "count": 10,
+      "date": "2026-10-03",
+      "count": 4,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 41,
@@ -3028,35 +3030,35 @@
       "index": 293
     },
     {
-      "date": "2026-09-06",
-      "count": 13,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-04",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 42,
       "dayIndex": 0,
       "index": 294
     },
     {
-      "date": "2026-09-07",
-      "count": 7,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-05",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 42,
       "dayIndex": 1,
       "index": 295
     },
     {
-      "date": "2026-09-08",
-      "count": 3,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-06",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 42,
       "dayIndex": 2,
       "index": 296
     },
     {
-      "date": "2026-09-09",
-      "count": 12,
+      "date": "2026-10-07",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 42,
@@ -3064,16 +3066,16 @@
       "index": 297
     },
     {
-      "date": "2026-09-10",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-08",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 42,
       "dayIndex": 4,
       "index": 298
     },
     {
-      "date": "2026-09-11",
+      "date": "2026-10-09",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3082,17 +3084,17 @@
       "index": 299
     },
     {
-      "date": "2026-09-12",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-10",
+      "count": 13,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 42,
       "dayIndex": 6,
       "index": 300
     },
     {
-      "date": "2026-09-13",
-      "count": 1,
+      "date": "2026-10-11",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 43,
@@ -3100,8 +3102,8 @@
       "index": 301
     },
     {
-      "date": "2026-09-14",
-      "count": 1,
+      "date": "2026-10-12",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 43,
@@ -3109,8 +3111,8 @@
       "index": 302
     },
     {
-      "date": "2026-09-15",
-      "count": 3,
+      "date": "2026-10-13",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 43,
@@ -3118,8 +3120,8 @@
       "index": 303
     },
     {
-      "date": "2026-09-16",
-      "count": 4,
+      "date": "2026-10-14",
+      "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 43,
@@ -3127,7 +3129,7 @@
       "index": 304
     },
     {
-      "date": "2026-09-17",
+      "date": "2026-10-15",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3136,7 +3138,7 @@
       "index": 305
     },
     {
-      "date": "2026-09-18",
+      "date": "2026-10-16",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3145,7 +3147,7 @@
       "index": 306
     },
     {
-      "date": "2026-09-19",
+      "date": "2026-10-17",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3154,8 +3156,8 @@
       "index": 307
     },
     {
-      "date": "2026-09-20",
-      "count": 1,
+      "date": "2026-10-18",
+      "count": 10,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
@@ -3163,8 +3165,8 @@
       "index": 308
     },
     {
-      "date": "2026-09-21",
-      "count": 1,
+      "date": "2026-10-19",
+      "count": 13,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
@@ -3172,25 +3174,25 @@
       "index": 309
     },
     {
-      "date": "2026-09-22",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-20",
+      "count": 8,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
       "dayIndex": 2,
       "index": 310
     },
     {
-      "date": "2026-09-23",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-21",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
       "dayIndex": 3,
       "index": 311
     },
     {
-      "date": "2026-09-24",
+      "date": "2026-10-22",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3199,25 +3201,25 @@
       "index": 312
     },
     {
-      "date": "2026-09-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-23",
+      "count": 16,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
       "dayIndex": 5,
       "index": 313
     },
     {
-      "date": "2026-09-26",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-24",
+      "count": 31,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 44,
       "dayIndex": 6,
       "index": 314
     },
     {
-      "date": "2026-09-27",
+      "date": "2026-10-25",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3226,7 +3228,7 @@
       "index": 315
     },
     {
-      "date": "2026-09-28",
+      "date": "2026-10-26",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3235,7 +3237,7 @@
       "index": 316
     },
     {
-      "date": "2026-09-29",
+      "date": "2026-10-27",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3244,43 +3246,43 @@
       "index": 317
     },
     {
-      "date": "2026-09-30",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-28",
+      "count": 6,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 45,
       "dayIndex": 3,
       "index": 318
     },
     {
-      "date": "2026-10-01",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-29",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 45,
       "dayIndex": 4,
       "index": 319
     },
     {
-      "date": "2026-10-02",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-10-30",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 45,
       "dayIndex": 5,
       "index": 320
     },
     {
-      "date": "2026-10-03",
-      "count": 4,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-10-31",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 45,
       "dayIndex": 6,
       "index": 321
     },
     {
-      "date": "2026-10-04",
+      "date": "2026-11-01",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3289,16 +3291,16 @@
       "index": 322
     },
     {
-      "date": "2026-10-05",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-02",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 46,
       "dayIndex": 1,
       "index": 323
     },
     {
-      "date": "2026-10-06",
+      "date": "2026-11-03",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3307,16 +3309,16 @@
       "index": 324
     },
     {
-      "date": "2026-10-07",
-      "count": 2,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-11-04",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 46,
       "dayIndex": 3,
       "index": 325
     },
     {
-      "date": "2026-10-08",
+      "date": "2026-11-05",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3325,17 +3327,17 @@
       "index": 326
     },
     {
-      "date": "2026-10-09",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-06",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 46,
       "dayIndex": 5,
       "index": 327
     },
     {
-      "date": "2026-10-10",
-      "count": 13,
+      "date": "2026-11-07",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 46,
@@ -3343,8 +3345,8 @@
       "index": 328
     },
     {
-      "date": "2026-10-11",
-      "count": 2,
+      "date": "2026-11-08",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 47,
@@ -3352,8 +3354,8 @@
       "index": 329
     },
     {
-      "date": "2026-10-12",
-      "count": 5,
+      "date": "2026-11-09",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 47,
@@ -3361,8 +3363,8 @@
       "index": 330
     },
     {
-      "date": "2026-10-13",
-      "count": 5,
+      "date": "2026-11-10",
+      "count": 2,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 47,
@@ -3370,16 +3372,16 @@
       "index": 331
     },
     {
-      "date": "2026-10-14",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-11-11",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 47,
       "dayIndex": 3,
       "index": 332
     },
     {
-      "date": "2026-10-15",
+      "date": "2026-11-12",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3388,16 +3390,16 @@
       "index": 333
     },
     {
-      "date": "2026-10-16",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-13",
+      "count": 2,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 47,
       "dayIndex": 5,
       "index": 334
     },
     {
-      "date": "2026-10-17",
+      "date": "2026-11-14",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3406,8 +3408,8 @@
       "index": 335
     },
     {
-      "date": "2026-10-18",
-      "count": 10,
+      "date": "2026-11-15",
+      "count": 8,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 48,
@@ -3415,8 +3417,8 @@
       "index": 336
     },
     {
-      "date": "2026-10-19",
-      "count": 13,
+      "date": "2026-11-16",
+      "count": 6,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 48,
@@ -3424,17 +3426,17 @@
       "index": 337
     },
     {
-      "date": "2026-10-20",
-      "count": 8,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-11-17",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 48,
       "dayIndex": 2,
       "index": 338
     },
     {
-      "date": "2026-10-21",
-      "count": 5,
+      "date": "2026-11-18",
+      "count": 15,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 48,
@@ -3442,17 +3444,17 @@
       "index": 339
     },
     {
-      "date": "2026-10-22",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-19",
+      "count": 11,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 48,
       "dayIndex": 4,
       "index": 340
     },
     {
-      "date": "2026-10-23",
-      "count": 16,
+      "date": "2026-11-20",
+      "count": 8,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 48,
@@ -3460,8 +3462,8 @@
       "index": 341
     },
     {
-      "date": "2026-10-24",
-      "count": 31,
+      "date": "2026-11-21",
+      "count": 76,
       "level": 2,
       "rawLevel": "SECOND_QUARTILE",
       "weekIndex": 48,
@@ -3469,35 +3471,35 @@
       "index": 342
     },
     {
-      "date": "2026-10-25",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-22",
+      "count": 6,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 49,
       "dayIndex": 0,
       "index": 343
     },
     {
-      "date": "2026-10-26",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-23",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 49,
       "dayIndex": 1,
       "index": 344
     },
     {
-      "date": "2026-10-27",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-24",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 49,
       "dayIndex": 2,
       "index": 345
     },
     {
-      "date": "2026-10-28",
-      "count": 6,
+      "date": "2026-11-25",
+      "count": 24,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 49,
@@ -3505,8 +3507,8 @@
       "index": 346
     },
     {
-      "date": "2026-10-29",
-      "count": 1,
+      "date": "2026-11-26",
+      "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 49,
@@ -3514,16 +3516,16 @@
       "index": 347
     },
     {
-      "date": "2026-10-30",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-11-27",
+      "count": 0,
+      "level": 0,
+      "rawLevel": "NONE",
       "weekIndex": 49,
       "dayIndex": 5,
       "index": 348
     },
     {
-      "date": "2026-10-31",
+      "date": "2026-11-28",
       "count": 0,
       "level": 0,
       "rawLevel": "NONE",
@@ -3532,16 +3534,16 @@
       "index": 349
     },
     {
-      "date": "2026-11-01",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-11-29",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 50,
       "dayIndex": 0,
       "index": 350
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-11-30",
       "count": 1,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -3550,34 +3552,34 @@
       "index": 351
     },
     {
-      "date": "2026-11-03",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-01",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 50,
       "dayIndex": 2,
       "index": 352
     },
     {
-      "date": "2026-11-04",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-02",
+      "count": 3,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 50,
       "dayIndex": 3,
       "index": 353
     },
     {
-      "date": "2026-11-05",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-03",
+      "count": 7,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 50,
       "dayIndex": 4,
       "index": 354
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-04",
       "count": 3,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
@@ -3586,62 +3588,62 @@
       "index": 355
     },
     {
-      "date": "2026-11-07",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-05",
+      "count": 1,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 50,
       "dayIndex": 6,
       "index": 356
     },
     {
-      "date": "2026-11-08",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-06",
+      "count": 203,
+      "level": 4,
+      "rawLevel": "FOURTH_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 0,
       "index": 357
     },
     {
-      "date": "2026-11-09",
-      "count": 1,
-      "level": 1,
-      "rawLevel": "FIRST_QUARTILE",
+      "date": "2026-12-07",
+      "count": 52,
+      "level": 2,
+      "rawLevel": "SECOND_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 1,
       "index": 358
     },
     {
-      "date": "2026-11-10",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-08",
+      "count": 12,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 2,
       "index": 359
     },
     {
-      "date": "2026-11-11",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-09",
+      "count": 26,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 3,
       "index": 360
     },
     {
-      "date": "2026-11-12",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-10",
+      "count": 7,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 4,
       "index": 361
     },
     {
-      "date": "2026-11-13",
-      "count": 3,
+      "date": "2026-12-11",
+      "count": 5,
       "level": 1,
       "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 51,
@@ -3649,23 +3651,41 @@
       "index": 362
     },
     {
-      "date": "2026-11-14",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-12",
+      "count": 11,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 51,
       "dayIndex": 6,
       "index": 363
     },
     {
-      "date": "2026-11-15",
-      "count": 0,
-      "level": 0,
-      "rawLevel": "NONE",
+      "date": "2026-12-13",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
       "weekIndex": 52,
       "dayIndex": 0,
       "index": 364
+    },
+    {
+      "date": "2026-12-14",
+      "count": 18,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
+      "weekIndex": 52,
+      "dayIndex": 1,
+      "index": 365
+    },
+    {
+      "date": "2026-12-15",
+      "count": 5,
+      "level": 1,
+      "rawLevel": "FIRST_QUARTILE",
+      "weekIndex": 52,
+      "dayIndex": 2,
+      "index": 366
     }
   ],
-  "fetchedAt": "2026-11-15T03:29:13.424Z"
+  "fetchedAt": "2026-12-15T17:18:29.051Z"
 }
